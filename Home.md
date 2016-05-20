@@ -1,0 +1,1 @@
+We are not using this WIKI but use an external [Confluence WIKI](https://isgroup.atlassian.net/wiki/display/MDL/) instead.
